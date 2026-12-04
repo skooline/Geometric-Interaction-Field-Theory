@@ -10,7 +10,7 @@ The manuscript formulates GIFT as an episode-based model in which reinforcement-
 
 At episode $(k)$, the model follows this causal sequence:
 
-1. The current expressed interaction \(X_k\) is mapped to a received interaction \(Z_k = \Gamma_{\Theta_k}(X_k)X_k\).
+1. The current expressed interaction $(X_k)$ is mapped to a received interaction $(Z_k = \Gamma_{\Theta_k}(X_k)X_k)$.
 2. A within-episode response diffusion produces first- and raw-second-moment contrasts, \(\Delta m_k\) and \(\Delta T_k\), against a matched no-reinforcement context.
 3. Exponential-recency memory variables \(u_{k+1}\) and \(S_{k+1}\) are updated from those contrasts.
 4. A Gibbs/softmax choice rule converts the updated memory into action probabilities. The resulting expected interaction shift \(\delta_k\) drives a regularized update of the field parameters \(\Theta_k\).

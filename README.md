@@ -8,7 +8,7 @@ The manuscript formulates GIFT as an episode-based model in which reinforcement-
 
 ## Model overview
 
-At episode \(k\), the model follows this causal sequence:
+At episode $(k)$, the model follows this causal sequence:
 
 1. The current expressed interaction \(X_k\) is mapped to a received interaction \(Z_k = \Gamma_{\Theta_k}(X_k)X_k\).
 2. A within-episode response diffusion produces first- and raw-second-moment contrasts, \(\Delta m_k\) and \(\Delta T_k\), against a matched no-reinforcement context.

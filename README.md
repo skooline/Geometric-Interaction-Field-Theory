@@ -2,7 +2,7 @@
 
 ## Interaction-field trajectories and reinforcement–geometry feedback
 
-![คำอธิบายรูป](images/screenshot.png)
+![images/screenshot.png](https://github.com/skooline/Geometric-Interaction-Field-Theory/tree/main)
 
 This repository contains the research manuscript **“Interaction-Field Trajectories in Geometric Interaction Field Theory: A Probabilistically Driven Reinforcement–Geometry Feedback Model”** by Chewin Pinmook (1 December 2026).
 

@@ -1,120 +1,49 @@
-# 🌌 Geometric Interaction Field Theory (GIFT)
+# Geometric Interaction Field Theory (GIFT)
 
-> **A Unified Framework for Real-time Manifold Dynamics, Interaction Field Theory (IFT), Reinforcement Source Tensors, and Continuous-Discrete Affective Systems.**
+## Interaction-field trajectories and reinforcement–geometry feedback
 
-![Interaction Manifold](https://raw.githubusercontent.com/skooline/Geometric-Interaction-Field-Theory/main/interaction_manifold.gif)
+This repository contains the research manuscript **“Interaction-Field Trajectories in Geometric Interaction Field Theory: A Probabilistically Driven Reinforcement–Geometry Feedback Model”** by Chewin Pinmook (1 December 2026).
 
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
-[![Math](https://img.shields.io/badge/Domain-Interaction%20Field%20Theory-purple.svg?style=for-the-badge)](https://github.com)
-[![License](https://img.shields.io/badge/License-MIT-green.svg?style=for-the-badge)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active%20Research-orange.svg?style=for-the-badge)]()
+The manuscript formulates GIFT as an episode-based model in which reinforcement-response moments affect a choice distribution, the expected behavioral shift updates an interaction field, and the updated field determines subsequent received interactions and an induced metric.
 
-## 📌 Overview
+## Model overview
 
-**GIFT** is a theoretical and computational framework designed to unify high-dimensional continuous field dynamics with discrete operational states. By modeling agent interactions, emotional cognitive dynamics, and reinforcement mechanisms onto differential geometric manifolds, this repository bridges non-linear dynamic systems, Interaction Field Theory (IFT), and real-time computational geometry.
+At episode \(k\), the model follows this causal sequence:
 
----
+1. The current expressed interaction \(X_k\) is mapped to a received interaction \(Z_k = \Gamma_{\Theta_k}(X_k)X_k\).
+2. A within-episode response diffusion produces first- and raw-second-moment contrasts, \(\Delta m_k\) and \(\Delta T_k\), against a matched no-reinforcement context.
+3. Exponential-recency memory variables \(u_{k+1}\) and \(S_{k+1}\) are updated from those contrasts.
+4. A Gibbs/softmax choice rule converts the updated memory into action probabilities. The resulting expected interaction shift \(\delta_k\) drives a regularized update of the field parameters \(\Theta_k\).
+5. An action is sampled to produce \(X_{k+1}\), and the reinforcement context follows its specified transition law.
 
-## 🗂️ Repository Structure
+The interaction geometry is induced by the graph of the field map. On a fixed episode slice, its spatial metric is \(G_k(x)=I+J_k(x)^\top J_k(x)\), where \(J_k=D_x[\Gamma_{\Theta_k}(x)x]\). The paper distinguishes a change in choice probabilities, a change in the field, and a change in the induced metric: one does not automatically imply the next.
 
-```
-.
-├── 📄 Geometric IFT.pdf                # Differential Geometry & Interaction Field Theory
-├── 📄 Reinforcement source tensor.pdf  # High-dimensional Reinforcement Learning Field Tensors
-├── 📄 Discrete & Continuous.pdf        # Hybrid Discrete-Continuous State Space Transitions
-├── 📄 Emotion.pdf                      # Affective Manifolds & Cognitive Dynamics
-└── 🐍 interaction_manifold_realtime.py # Real-time Python implementation for Manifold Solvers
-```
+## What the manuscript establishes
 
----
+Under its stated assumptions, the manuscript gives well-posedness results for the response diffusion and choice readout, derives a regularized field update, and proves existence of finite-path laws and at least one invariant probability measure on a compact state space.
 
-## 🔬 Core Theoretical Modules
+These results do **not** establish uniqueness of the invariant measure, mixing, convergence of individual paths, or a psychological mechanism. The paper treats GIFT as a mathematically specified, testable model; its behavioral and constitutive assumptions require independent empirical assessment.
 
-### 1. 📐 Geometric Interaction Field Theory (IFT)
-* **File:** `Geometric IFT.pdf`
-* **Key Concept:** Formulates Interaction manifold on curved Riemannian manifolds. Computes metric tensor evolution $g_{ij}$ and connections $\Gamma_{bc}^a$ under non-Euclidean geometry.
+## Repository contents
 
-### 2. ⚡ Reinforcement Source Tensor
-* **File:** `Reinforcement source tensor.pdf`
-* **Key Concept:** Replaces scalar reward signals with localized tensor field sources $\mathcal{T}_{\mu
-\nu}$, propagating policy updates across interaction manifolds using field-theoretic PDEs.
+- [GIFT_Interaction_Field_Trajectories_Revised_v2.pdf](GIFT_Interaction_Field_Trajectories_Revised_v2.pdf) — research manuscript.
 
-### 3. 🔄 Discrete & Continuous Mechanics
-* **File:** `Discrete & Continuous.pdf`
-* **Key Concept:** Establishes dual representations for system phase spaces, bridging topological quantum-like discrete jumps with smooth continuous geodesics.
+The repository currently contains the manuscript PDF. A Python simulation script is not included here.
 
-### 4. 🧠 Affective & Emotion Dynamics
-* **File:** `Emotion.pdf`
-* **Key Concept:** Maps psychological state transitions and cognitive vector fields onto dynamic attractor basins on low-dimensional manifolds.
+## Read the paper
 
----
+Open the [PDF manuscript](GIFT_Interaction_Field_Trajectories_Revised_v2.pdf) for the full definitions, assumptions, derivations, and proofs.
 
-## 💻 Computation & Real-time Simulation
+## Citation
 
-The core script `interaction_manifold_realtime.py` provides an interactive, real-time solver for field interactions and tensor metric deformation.
-
-### Key Features of `interaction_manifold_realtime.py`:
-- ⏱️ **Real-time Integration:** High-performance numerical integration of field equations.
-- 🌐 **Manifold Deformation:** Live tracking of metric tensor dynamics under external source excitation.
-- 🎨 **Visual Output:** Dynamic 3D/2D projection of vector fields and Curvature of surfaces.
-
----
-
-## 🚀 Quick Start
-
-### 1. Prerequisites
-Ensure you have Python 3.10+ and the required scientific computing libraries installed:
-
-```bash
-pip install numpy scipy matplotlib torch
-```
-
-### 2. Run Real-time Engine
-
-```bash
-python interaction_manifold_realtime.py
-```
-
----
-
-## 📐 Mathematical Formulation Snippet
-
-The governing metric evolution on the interaction manifold is expressed as:
-
-$$ \frac{\partial g_{ij}}{\partial t} = -2 R_{ij} + 
-\nabla_i V_j + 
-\nabla_j V_i + \mathcal{T}_{ij}^{	ext{RL}} $$
-
-Where:
-* $R_{ij}$ is the **Ricci curvature tensor** of the interaction field.
-* $V_i$ represents the **affective-cognitive drift vector**.
-* $\mathcal{T}_{ij}^{	ext{RL}}$ is the **Reinforcement Source Tensor**.
-
----
-
-## 🛣️ Roadmap
-
-- [x] Theoretical formulation of Riemannian interaction Field Theory.
-- [x] Tensor field formulation for multi-agent reinforcement learning.
-- [x] Real-time metric solver (`interaction_manifold_realtime.py`).
-- [ ] CUDA/GPU acceleration for high-dimensional tensor operations.
-- [ ] WebGL interactive manifold visualizer dashboard.
-
----
-
-## 📄 License & Citation
-
-Distributed under the **MIT License**. See `LICENSE` for details.
-
-If you find this research work useful, please cite our papers in your academic publications:
-
-```bibtex
-@article{gift2026,
-  title={Geometric Interaction Field Theory and Reinforcement Source Tensors in Dynamic Affective Manifolds},
-  author={Chewin Pinmook},
-  year={2026},
-  journal={Repository of Continuous & Discrete Field Dynamics}
+~~~bibtex
+@misc{pinmook2026interactionfieldtrajectories,
+  author       = {Pinmook, Chewin},
+  title        = {Interaction-Field Trajectories in Geometric Interaction Field Theory:
+                  A Probabilistically Driven Reinforcement--Geometry Feedback Model},
+  year         = {2026},
+  date         = {2026-12-01},
+  howpublished = {Research manuscript},
+  url          = {https://github.com/skooline/Geometric-Interaction-Field-Theory}
 }
-```
-
----
+~~~

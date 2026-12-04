@@ -2,6 +2,8 @@
 
 ## Interaction-field trajectories and reinforcement–geometry feedback
 
+![คำอธิบายรูป](images/screenshot.png)
+
 This repository contains the research manuscript **“Interaction-Field Trajectories in Geometric Interaction Field Theory: A Probabilistically Driven Reinforcement–Geometry Feedback Model”** by Chewin Pinmook (1 December 2026).
 
 The manuscript formulates GIFT as an episode-based model in which reinforcement-response moments affect a choice distribution, the expected behavioral shift updates an interaction field, and the updated field determines subsequent received interactions and an induced metric.

@@ -4,6 +4,8 @@
 
 **Research software by Chewin Pinmook**
 
+![คำอธิบายรูป](assets/diagram.png)
+
 A Python-based numerical laboratory for exploring the coupled evolution of interaction geometry, information, reinforcement, and stochastic behavioral trajectories under the Geometric Interaction Field Theory (GIFT) framework.
 
 The application implements a two-dimensional specialization of the metric evolution equation in GIFT Paper V, with a Gibbs covariance-contrast reinforcement source inspired by Paper II. It provides interactive animation, adjustable utility functions, and real-time visualization of the full metric tensor.

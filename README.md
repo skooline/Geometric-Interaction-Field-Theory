@@ -4,7 +4,7 @@
 
 **Research software by Chewin Pinmook**
 
-![คำอธิบายรูป](assets/diagram.png)
+![assets/diagram.png](https://raw.githubusercontent.com/skooline/Geometric-Interaction-Field-Theory/refs/heads/main/GIFT_Manifold.png)
 
 A Python-based numerical laboratory for exploring the coupled evolution of interaction geometry, information, reinforcement, and stochastic behavioral trajectories under the Geometric Interaction Field Theory (GIFT) framework.
 

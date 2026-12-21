@@ -105,7 +105,7 @@ $$
 }
 $$
 
-Equivalently, writing $R^{\mathrm{eff}}_{\mu\nu} = R_{\mu\nu}-(1-\eta)Q_{\mu\nu}$,
+Equivalently, writing $R^{\mathrm{eff}}_ {\mu\nu} = R_{\mu\nu} - (1-\eta)Q_{\mu\nu}$,
 
 $$
 \partial_t g_{\mu\nu}
